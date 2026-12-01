@@ -8,7 +8,7 @@ public class Pessoa {
         this.local=local;
     }
 
-    public void exibe(){
+    public String exibe(){
         return nome+" trabalha no setor "+local;
     }
 }
